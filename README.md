@@ -532,6 +532,11 @@ As alterações estão registradas no histórico Git.
 
 No local para ajudar a criar no profile lab ao invés de usar aws configure usar este comando:  nano ~/.aws/credentials
 
+[lab]
+aws_access_key_id = 
+aws_secret_access_key = 
+aws_session_token =
+
 Para subir para o aws academy:
 cp terraform.tfvars.example terraform.tfvars
 nano terraform.tfvars
